@@ -1,0 +1,2 @@
+# Teknik
+mengenal teknik
